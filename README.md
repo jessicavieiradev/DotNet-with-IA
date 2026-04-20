@@ -79,13 +79,13 @@ dotnet test
 
 > ⚠️ Due to API costs, this project does not have a public deployment link. Below you can watch a screen recording of the system in action.
 
-**Talk with AI**
+**Talk with AI**  
 ![Talk with AI](Assets/chatgif.gif)
 
-**Generate Recipes**
+**Generate Recipes**  
 ![Generate Recipes](Assets/recipegif.gif)
 
-**Generate Images**
+**Generate Images**  
 ![Generate Images](Assets/imagegif.gif)
 
 ---
@@ -96,4 +96,4 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-Made with ☕ by [Your Name]
+Made with ☕ by Jessica Vieira
