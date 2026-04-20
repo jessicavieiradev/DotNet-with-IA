@@ -1,0 +1,6 @@
+@DotNetIA.API_HostAddress = http://localhost:8080
+
+GET {{DotNetIA.API_HostAddress}}/scalar/v1
+Accept: application/json
+
+###

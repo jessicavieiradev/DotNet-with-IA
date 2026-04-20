@@ -1,0 +1,74 @@
+# =============================
+# .NET
+# =============================
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.rsuser
+.idea/
+
+# Publish
+publish/
+out/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET
+wwwroot/
+
+# =============================
+# Secrets & Environment
+# =============================
+.env
+*.env
+!*.env.example
+secrets.json
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+
+# User Secrets
+%APPDATA%/Microsoft/UserSecrets/
+
+# =============================
+# React / Node
+# =============================
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =============================
+# Docker
+# =============================
+docker-compose.override.yml
+
+# =============================
+# OS
+# =============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =============================
+# Logs
+# =============================
+*.log
+logs/

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DotNetIA.API/DotNetIA.API.csproj" />
+  <Project Path="DotNetIA.Tests/DotNetIA.Tests.csproj" Id="bfb8ff56-9642-48b3-a11c-54ed87d4e4cc" />
+</Solution>
